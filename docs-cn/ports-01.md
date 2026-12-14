@@ -1,4 +1,4 @@
-# ComfyUI-MiniMax-Remover · 接线图册
+# MiniMax Remover · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -16,17 +16,7 @@
 
 工作流标识 `MinimaxImageRemover`　·　菜单 `🧪AILab/🧼MiniMax-Remover`
 
-```mermaid
-flowchart LR
-    N["MiniMax Image Object Remover"]
-    A["image · IMAGE<br/>mask · MASK<br/>mask_dilation_iterations · INT<br/>num_inference_steps · INT<br/>另有 3 项"] -->|必填| N
-    B["seed · INT"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax Image Object Remover · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +36,7 @@ flowchart LR
 
 工作流标识 `ImageSizeAdjuster`　·　菜单 `🧪AILab/🧼MiniMax-Remover`
 
-```mermaid
-flowchart LR
-    N["MiniMax Image Size Adjuster"]
-    A["adjustment_mode · COMBO<br/>divisible_by · COMBO<br/>image · IMAGE<br/>pad_color · COMBO<br/>另有 1 项"] -->|必填| N
-    B["mask · MASK"] -->|可选| N
-    N -->|输出| Z["adjusted_image · IMAGE<br/>adjusted_mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax Image Size Adjuster · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +55,7 @@ flowchart LR
 
 工作流标识 `MinimaxModelLoader`　·　菜单 `🧪AILab/🧼MiniMax-Remover`
 
-```mermaid
-flowchart LR
-    N["MiniMax Model Loader"]
-    B["device · COMBO<br/>local_files_only · BOOLEAN<br/>scheduler · COMBO<br/>torch_dtype · COMBO"] -->|可选| N
-    N -->|输出| Z["vae · VAE<br/>transformer · TRANSFORMER<br/>scheduler · SCHEDULER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax Model Loader · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,17 +73,7 @@ flowchart LR
 
 工作流标识 `MinimaxVideoLoader`　·　菜单 `🧪AILab/🧼MiniMax-Remover`
 
-```mermaid
-flowchart LR
-    N["MiniMax Video Loader"]
-    A["video_file · COMBO"] -->|必填| N
-    B["frame_step · INT<br/>max_frames · INT<br/>start_frame · INT<br/>target_height · INT<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["video_frames · IMAGE<br/>frame_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax Video Loader · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,17 +92,7 @@ flowchart LR
 
 工作流标识 `MinimaxVideoRemover`　·　菜单 `🧪AILab/🧼MiniMax-Remover`
 
-```mermaid
-flowchart LR
-    N["MiniMax Video Object Remover"]
-    A["mask_dilation_iterations · INT<br/>masks · MASK<br/>num_inference_steps · INT<br/>scheduler · SCHEDULER<br/>另有 3 项"] -->|必填| N
-    B["seed · INT"] -->|可选| N
-    N -->|输出| Z["video_frames · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax Video Object Remover · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
